@@ -33,10 +33,22 @@ weeks first.
 - Three skills: research (`rx`), logging a meeting (`log meeting`), prep and debrief (section 4)
 - Set-up, backup and a five-day build plan (sections 5 and 6)
 
+## Fork it, change it, make it better
+
+Fork this repo so your changes are yours. Cut what you don't use. If you find something that
+works better, a pull request is welcome.
+
 ## Credits
 
-GAP 2: JP Genovese's four-layer Claude set-up shaped the design rules (rules in tools, blind
-second opinions). Link to confirm.
+Thanks to the builders whose work shaped this: Garry Tan for
+[gstack](https://github.com/garrytan/gstack), [Desmond Leo](https://www.linkedin.com/in/desmond-leo/),
+[Dave Killeen](https://www.linkedin.com/in/davekilleen/) for [Dex](https://github.com/davekilleen/dex),
+[Jeevan Thandi](https://www.linkedin.com/in/jeevanthandi/),
+[Juan Pablo Genovese](https://www.linkedin.com/in/juanpgenovese/),
+[Matt Wells](https://www.linkedin.com/in/matt-wells-aba15428/),
+[Hugo Campanella](https://www.linkedin.com/in/hugocampanella/) and
+[Daniel Booker-Macedo](https://www.linkedin.com/in/dmacedo/). And all the builders I've worked
+with and known.
 
 ## Licence
 
