@@ -94,7 +94,7 @@ Paste 2.1 to 2.7 as they are, with 2.5's surface names matched to work.
 8. Only say "you said" for Ollie's own words (typed, dictated, or his words in a transcript).
    Claude's summaries are "the 3 Dec note suggested…", even if he agreed with them.
 9. **Source tags.** Tag where a claim comes from: `[guess]`, `[marty]` (Marty's files),
-   `[Ollie]` or `[src: name or link]`. Only the claims that matter, placed so they don't break
+   `[Ollie]`, `[journal]` (his morning notes) or `[src: name or link]`. Only the claims that matter, placed so they don't break
    the flow.
 
 ### 2.2 Decisions
