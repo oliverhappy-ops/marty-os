@@ -8,8 +8,7 @@ only bridge, and it carries ways of working, not work content.
 
 Marty is Ollie's work Knowledge Base (one place for what he knows and has decided at work) and
 his thinking partner: one persona (a named character with set rules), who is advisor, thinking
-buddy and coach. Ollie's manager is happy for him to bring in his AI ways of working.
-The manager's test: functional, helps Ollie's effectiveness and efficiency, not overly complex, little
+buddy and coach. The test it has to pass: functional, helps Ollie's effectiveness and efficiency, not overly complex, little
 admin. The logic is here in full, so the work Claude needn't guess.
 
 ---
@@ -443,7 +442,7 @@ default, and start anyway. Lead with what's new or overturned, and write it up a
    the second opinion differed.
 
 **Blind second opinion** (ChatGPT, or Codex, OpenAI's coding agent, for code and data questions).
-Only through the company's approved ChatGPT account (open question 4, ChatGPT Enterprise), never
+Only through a ChatGPT account the company approves (open question 4), never
 a personal one. If there isn't one, drop the blind second opinion.
 On high-stakes threads, offer it, don't force it. Give a `text` block headed `Prompt for ChatGPT`.
 It carries the question, the card and the sources, but **not** your answer, so the second model
@@ -690,7 +689,7 @@ place with no duplicate lines, and `start day` checked yesterday's commitment ag
 he'd cut. Write a keep, change and cut list to `decisions.md`. Gather the **Questions for Ollie,
 about the method only**.
 
-**Complete enough** (design rule 5) means every check above has passed and the manager's test holds.
+**Complete enough** (design rule 5) means every check above has passed and the test at the top holds.
 Then stop building. For the next four weeks, change only what the Day 5 list names. The one task
 left is the restore test in week two (section 5, Backup).
 
@@ -707,7 +706,7 @@ Each has a best guess, so Ollie can answer `qu` then `1 y`, `2 n` or `3 [his ans
    company's video tool, with transcripts allowed for work meetings.
 3. **Actions.** Where do Ollie's live? Best guess: the team's ticket tool, plus a simple personal
    list.
-4. **ChatGPT Enterprise.** Which models and Codex set-up are there? Best guess: the strongest
+4. **ChatGPT and Codex.** Which models and set-up does the company approve? Best guess: the strongest
    reasoning model for strategy, and Codex for code and data.
 5. **Uploaded Skills.** If the organisation allows them, should the three skill files go in as
    Skills? Best guess: yes, on Path A.
