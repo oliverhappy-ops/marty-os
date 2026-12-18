@@ -7,7 +7,10 @@ meeting prep. It runs on Claude, from plain Markdown files.
 This repo is one file, `setting-up-marty.md`. Give it to a fresh Claude thread at work and it
 sets Marty up with you, one small step a day for five working days.
 
-GAP 1: two or three lines from Ollie on why he built it and what it's done for him so far.
+Why I built it: I wanted one thread to rule them all, a daily thread for thinking and
+prioritising. It helps me stay focused and keeps me accountable. It's my place of calm in a
+chaotic product experience: step back, define priorities, then drill in and execute on forked
+threads. (Ollie Happy)
 
 ## How to use it
 
