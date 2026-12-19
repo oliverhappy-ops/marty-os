@@ -5,7 +5,7 @@ decided, runs a short morning plan with coaching, and helps with research, meeti
 meeting prep. It runs on Claude, from plain Markdown files.
 
 This repo is one file, `setting-up-marty.md`. Give it to a fresh Claude thread at work and it
-sets Marty up with you, one small step a day for five working days.
+sets Marty up with you in five small steps, at whatever pace suits you.
 
 Why I built it: I wanted one thread to rule them all, a daily thread for thinking and
 prioritising. It helps me stay focused and keeps me accountable. It's my place of calm in a
@@ -34,7 +34,7 @@ weeks first.
   yes (section 2)
 - Marty: the turn shape, coaching lenses, commitments and the morning check-in (section 3)
 - Three skills: research (`rx`), logging a meeting (`log meeting`), prep and debrief (section 4)
-- Set-up, backup and a five-day build plan (sections 5 and 6)
+- Set-up, backup and a five-step build plan (sections 5 and 6)
 
 ## Fork it, change it, make it better
 

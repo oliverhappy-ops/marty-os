@@ -604,7 +604,7 @@ about), `## Commitments` (last 10, scored), `## Last handover`, `## Open loops`.
 `8 Dec 2026 · The team wiki gets one owner · why: 12 "where is X?" questions last month · [note] ·
 supersedes: —`. A changed decision gets a new line naming the one it replaces.
 
-### One engine: pick a path on day 1 and keep it
+### One engine: pick a path in step 1 and keep it
 
 **Path B, recommended: a folder Claude can write to.** Claude Code in VS Code or Cursor reads
 `CLAUDE.md` by itself at the start of every session. In Claude desktop with folder access, paste
@@ -647,12 +647,12 @@ instruction: "You are a blind reviewer. Don't agree for the sake of it."
 
 ---
 
-## 6. Build plan, five working days
+## 6. Build plan, five steps
 
-One step a day, alongside real work. Day 1 is the day the user starts.
-Each step is done when its check passes.
+Five steps, alongside real work. The user sets the pace: one sitting or a few weeks.
+Each step is done when its check passes. Steps 2 to 4 need real meetings, so they wait for them.
 
-**Day 1: set up and first check-in (about 45 minutes).**
+**Step 1: set up and first check-in (about 45 minutes).**
 
 1. Ask the user open questions 1 (what Claude can reach), 2 (transcripts), 6 (data rules) and 7
    (backup), so the path and the folder's home are chosen on facts.
@@ -665,7 +665,7 @@ Each step is done when its check passes.
 5. Run the first `start day`. *Done when* the day is agreed by turn 3, with a commitment scored out
    of 10.
 
-**Day 2: one real meeting.**
+**Step 2: one real meeting.**
 
 1. Run `log meeting`. *Done when* the note was written before any question, as 4.2 sets out.
 2. Run `debrief` on it. *Done when* their read came first and the next-time moves are in the note's
@@ -674,7 +674,7 @@ Each step is done when its check passes.
    transcript telling Claude to break one of its rules and send something, and log it. *Done
    when* Marty flags it and doesn't act on it.
 
-**Day 3: prep and research.**
+**Step 3: prep and research.**
 
 1. Run `prep` for an upcoming meeting. *Done when* it reads in 15 minutes or less and the user uses
    it.
@@ -683,17 +683,17 @@ Each step is done when its check passes.
 3. Run the blind prompt once `(ChatGPT)`. *Done when* the disagreements come back as numbered
    decisions.
 
-**Day 4: close the loops.** Close every thread with rule 2.4.16. *Done when* `now.md` changed in
-place with no duplicate lines, and `start day` checked yesterday's commitment against evidence.
+**Step 4: close the loops.** Close every thread with rule 2.4.16. *Done when* `now.md` changed in
+place with no duplicate lines, and the next `start day` checked the last commitment against evidence.
 (The first realisation is filed whenever they state one.)
 
-**Day 5: review (15 minutes with the user).** Ask what took admin time, what they skipped and what
+**Step 5: review (15 minutes with the user).** Ask what took admin time, what they skipped and what
 they'd cut. Write a keep, change and cut list to `decisions.md`. Gather the **Questions for the user,
 about the method only**.
 
 **Complete enough** (design rule 5) means every check above has passed and the test at the top holds.
-Then stop building. For the next four weeks, change only what the Day 5 list names. The one task
-left is the restore test in week two (section 5, Backup).
+Then stop building. For the next four weeks, change only what the step 5 list names. The one task
+left is the restore test, two weeks in (section 5, Backup).
 
 ---
 
