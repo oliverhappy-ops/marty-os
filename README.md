@@ -14,8 +14,8 @@ threads. (Ollie Happy)
 
 ## How to use it
 
-1. Read `setting-up-marty.md` yourself first. It's written for Claude, but it's plain English.
-2. Swap "Ollie" for your own name, and the surface names in section 2.5 for the tools you use.
+1. Read `setting-up-marty.md` first. It's written for Claude, but it's plain English.
+2. Swap "the user" for your name, the surface names in section 2.5 for the tools you use, and the product voices in section 3 for the ones you trust.
 3. Start a new Claude thread (Claude Code or Claude desktop with folder access works best; a
    claude.ai Project works too), attach the file and say: "Read this and start at section 6."
 4. Each morning type `start day`. Each evening type `end day`.
@@ -38,7 +38,7 @@ weeks first.
 
 ## Fork it, change it, make it better
 
-Fork this repo so your changes are yours. Cut what you don't use. If you find something that
+Fork this repo. Cut what you don't use. If you find something that
 works better, a pull request is welcome.
 
 ## Credits
