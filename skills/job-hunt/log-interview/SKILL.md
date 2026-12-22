@@ -67,6 +67,10 @@ Then, under `## Debrief`:
 
 1. **How you did:** a one-line verdict, then the evidence (how the interviewer engaged,
    the follow-ups, how it ended). Agree or disagree with the user's read, and say why.
+   Then **Chance of progression: Very high, High, Unclear, Low or Very low**: how likely
+   is the user to get to the next stage? Give the two or three moments that point each
+   way. It is a guess from one side of the call, so say so, and never soften it or talk
+   it up. Use Unclear only when the evidence really is mixed or thin.
 2. **What landed:** three to five items, each with the line they actually said.
 3. **Do more / Do less / Stop:** at most three each, each tied to a moment in the call.
    "Stop" is for breaches: an agreed answer broken, an unsourced figure, something on the
@@ -146,6 +150,7 @@ no question file mentions yet. Show the plan first when it runs that way.
 
 ## Stage 6: report
 
-One reply: the interview file; the debrief; one line per question (prompt, added or new);
+One reply: the interview file; the debrief, with the chance of progression near the top;
+one line per question (prompt, added or new);
 then, as numbered decisions, any draft to lock and any agreed answer the interview suggests
 changing. End with **Next: `prep interview` for S[n+1]**, or **Next: `close role`**.

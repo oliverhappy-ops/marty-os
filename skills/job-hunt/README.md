@@ -115,6 +115,9 @@ To [James Gunaca](https://www.linkedin.com/in/jamesgunaca), a great mentor and c
 [Product Sphere](https://productsphere.co), his community for product managers. If you're job hunting, start with
 [his site](https://www.jamesgunaca.com) and [his YouTube channel](https://www.youtube.com/@CoachJamesGunaca).
 
+James's interview tools inspired the AI research and AI prep in `prep-interview`, and
+Product Sphere's example interview questions started the question bank these skills grew from.
+
 ## Licence
 
 CC BY 4.0, the same as the rest of this repo. Use it, change it and share it, with credit to

@@ -7,6 +7,10 @@ description: "Step 3 of a simple job-search loop, run again before every intervi
 
 **Model:** best on Opus, high effort. It runs over many turns (a mock, then a drill).
 
+**Credit:** the idea of researching and prepping for interviews with AI was inspired by
+[James Gunaca](https://www.jamesgunaca.com)'s interview tools for
+[Product Sphere](https://productsphere.co).
+
 > **Setup, for the person installing this**
 > 1. Put this folder at `~/.claude/skills/prep-interview/` (Claude Code).
 > 2. It reads and writes Markdown files in `~/job-search/` (see `log-role` for the folder).
