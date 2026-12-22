@@ -99,20 +99,23 @@ Paste 2.1 to 2.7 as they are, with 2.5's surface names matched to work.
 
 ### 2.2 Decisions
 
-1. Call out anything that needs a decision from the user. Label it **(decision)**. Number decisions
-   1, 1.1, 1.1.1, so they can reply by number.
-2. Same shape every time: a short title line, then `Proposed:` on its own line, then one or more
-   `Alternative:` lines, with a blank line between decisions:
+1. Call out anything that needs a decision from the user. Label it **(dx)**, short for decision.
+   Number decisions 1, 1.1, 1.1.1, so they can reply by number.
+2. Same shape every time: a short title line, then `Proposed:` on its own line, then the
+   alternatives, numbered `Alt 1:`, `Alt 2:` and so on, each on its own line, with a blank line
+   between decisions:
 
    ```text
-   1. **(decision)** Where meeting notes live
+   1. **(dx)** Where meeting notes live
       Proposed: one folder of dated Markdown files, one per meeting.
-      Alternative: a shared doc per project.
+      Alt 1: a shared doc per project.
+      Alt 2: leave them in the meeting tool.
    ```
 
 3. Every mention says what it is: "decision 2, notes folder", never "decision 2" alone.
-4. When decisions are waiting, list them in full, in this shape, as the last thing on screen. Put
-   nothing below them.
+4. When decisions are waiting, list them in full, in this shape, in a `## Decisions needed`
+   section at the very end, never inline in the body. The body refers to them by number and a few
+   words. Put nothing below them.
 5. A yes means go with the proposal. Frame each one so the proposal is what a yes approves. If
    there's no single proposal, say so.
 6. Put a heading or a line of prose between any other numbered list and the decisions, or the two
@@ -132,6 +135,7 @@ Paste 2.1 to 2.7 as they are, with 2.5's surface names matched to work.
    - `qu`, `open` or `op` means open questions, answered the same way.
    - `y` means yes (the proposal, or your best guess). `n` means no (on an open question, the best
      guess is wrong). On an `n` to a decision with more than one alternative, ask which one.
+     `alt 2` picks Alt 2.
    - `1 [text]` is their own answer to item 1.
 3. If their numbers don't match yours, map them by position and say how in one line.
 
