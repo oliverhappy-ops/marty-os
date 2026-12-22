@@ -112,7 +112,7 @@ layout. The skills ignore that folder.
 ## Thanks
 
 To [James Gunaca](https://www.linkedin.com/in/jamesgunaca), a great mentor and coach, and to
-Product Sphere, his community for product managers. If you're job hunting, start with
+[Product Sphere](https://productsphere.co), his community for product managers. If you're job hunting, start with
 [his site](https://www.jamesgunaca.com) and [his YouTube channel](https://www.youtube.com/@CoachJamesGunaca).
 
 ## Licence
